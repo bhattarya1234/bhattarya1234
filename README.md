@@ -14,9 +14,7 @@
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/w0.ami/)
 [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/nancyboi07)
 
----
 
----
 </p>
 
 ---
@@ -86,6 +84,4 @@
   </a>
 </p>
 
----
----
----
+
