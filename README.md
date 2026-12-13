@@ -1,25 +1,22 @@
-# 👋 Hey, I'm Aarya
 
-Full-stack wizard from Nepal 🇳🇵 — turning caffeine ☕ and pure chaos into code 💻
+# Aarya 👋
+
+Developer from Nepal 🇳🇵
+
+Interested in building for the web and exploring how things work behind the scenes.
+
+- 🔭 Building personal projects
+- 🌱 Learning React, Node.js, Git & Docker
+- 💻 Working with JavaScript and web technologies
+- ⚡ Always experimenting and learning something new
 
 ---
 
-## 💼 Work & Learning
-
-- 🔭 **Currently Building:** Personal projects with **JavaScript**, **React**, **Node.js**  
-- 🌱 **Currently Learning:** **Git**, **Docker**, **Node.js** 
-- 💬 **Ask Me About:** **JavaScript**, **React**, Backend basics  
-- ⚡ **Fun Fact:** I break things just to rebuild them better 😎
-
----
-
-## 🌐 Socials
+### 🌐 Connect
 
 [![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/profile.php?id=100079258781761)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/wh0_ami_/) 
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://x.com/AryaBhatt298280)
-
----
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/w0.ami/)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/AryaBhatt298280)
 
 ## 💻 Tech Stack
 
