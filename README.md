@@ -76,10 +76,16 @@
 <p align="center">
   <img src="./contact.svg" width="100%" alt="Contact">
 </p>
-## ⚡CONNECT
+## CONTACT
 
 <p>
-  <a href="mailto:bhattarya190@gmail.com">Email</a>
+  <a href="mailto:bhattarya190@gmail.com">
+    <img src="https://cdn.simpleicons.org/gmail/EA4335" width="16" alt="Gmail"/> Email
+  </a>
   &nbsp;·&nbsp;
-  <a href="https://bhattarya1234.github.io/Portfolio/">Portfolio</a>
+  <a href="https://bhattarya1234.github.io/Portfolio/">
+    <img src="https://cdn.simpleicons.org/googlechrome/4285F4" width="16" alt="Portfolio"/> Portfolio
+  </a>
 </p>
+
+---
