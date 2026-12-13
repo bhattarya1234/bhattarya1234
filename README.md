@@ -1,28 +1,28 @@
 
-# Aarya 👋
+# 👋 Hey, I'm Aarya
 
-**Developer from Nepal 🇳🇵**
+### `Developer from Nepal 🇳🇵`
 
 Interested in web development, building personal projects, and exploring how things work behind the scenes.
 
-- 🔭 Currently working on personal projects
-- 🌱 Learning React, Node.js, Git & Docker
-- 💻 Working with JavaScript and modern web technologies
-- ⚡ Always experimenting, building and learning
+- 🔭 **Building:** Personal projects
+- 🌱 **Learning:** React, Node.js, Git & Docker
+- 💻 **Working with:** JavaScript and web technologies
+- ⚡ **Always:** Experimenting and learning
 
 ---
 
-## 🌐 Connect
+## 🌐 CONNECT
 
-[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=flat&logo=facebook&logoColor=white)](https://www.facebook.com/profile.php?id=100079258781761)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white)](https://www.instagram.com/w0.ami/)
-[![X](https://img.shields.io/badge/X-000000?style=flat&logo=x&logoColor=white)](https://x.com/AryaBhatt298280)
+[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/profile.php?id=100079258781761)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/w0.ami/)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/AryaBhatt298280)
 
 ---
 
-## 💻 Tech Stack
+## 💻 TECH STACK
 
-### Development
+### DEVELOPMENT
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
@@ -37,7 +37,7 @@ Interested in web development, building personal projects, and exploring how thi
 ![npm](https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-0db7ed?style=for-the-badge&logo=docker&logoColor=white)
 
-### Tools & Environments
+### TOOLS & ENVIRONMENTS
 
 ![VS Code](https://img.shields.io/badge/VS_Code-0078D7?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
@@ -45,7 +45,7 @@ Interested in web development, building personal projects, and exploring how thi
 ![Garuda Linux](https://img.shields.io/badge/Garuda_Linux-27AE60?style=for-the-badge&logo=garuda&logoColor=white)
 ![Rainmeter](https://img.shields.io/badge/Rainmeter-19519B?style=for-the-badge&logo=rainmeter&logoColor=white)
 
-### Security & Networking
+### SECURITY & NETWORKING
 
 ![Hack The Box](https://img.shields.io/badge/Hack_The_Box-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black)
 ![Metasploit](https://img.shields.io/badge/Metasploit-3795D2?style=for-the-badge&logo=metasploit&logoColor=white)
@@ -56,14 +56,14 @@ Interested in web development, building personal projects, and exploring how thi
 
 ---
 
-## ☁️ Hosting & Deployment
+## ☁️ HOSTING & DEPLOYMENT
 
 ![Replit](https://img.shields.io/badge/Replit-F26207?style=for-the-badge&logo=replit&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 ![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)
 ![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-181717?style=for-the-badge&logo=github&logoColor=white)
 
-### Development & Tunneling
+### DEVELOPMENT & TUNNELING
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Ngrok](https://img.shields.io/badge/Ngrok-29C1FF?style=for-the-badge&logo=ngrok&logoColor=white)
@@ -71,7 +71,7 @@ Interested in web development, building personal projects, and exploring how thi
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GITHUB STATS
 
 <table>
   <tr>
@@ -88,10 +88,10 @@ Interested in web development, building personal projects, and exploring how thi
 
 ---
 
-## 📫 Contact
+## 📫 CONTACT
 
-- **Email:** [bhattarya190@gmail.com](mailto:bhattarya190@gmail.com)
-- **Portfolio:** [bhattarya1234.github.io/Portfolio](https://bhattarya1234.github.io/Portfolio/)
+- **Email:** bhattarya190@gmail.com
+- **Portfolio:** [Visit Website](https://bhattarya1234.github.io/Portfolio/)
 
 ---
 
