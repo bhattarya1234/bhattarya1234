@@ -81,13 +81,14 @@
 
 <p align="left">
   <a href="mailto:bhattarya190@gmail.com">
-    <img src="https://cdn.simpleicons.org/gmail/EA4335" width="19" align="middle" alt="Gmail"/> &nbsp; Email
+    <img src="https://img.shields.io/badge/✉_EMAIL-1A1A1A?style=for-the-badge&logo=gmail&logoColor=EA4335" height="32" alt="Email"/>
   </a>
-  &nbsp;&nbsp;&nbsp;&nbsp;
+  &nbsp;&nbsp;
   <a href="https://bhattarya1234.github.io/Portfolio/">
-    <img src="https://cdn.simpleicons.org/googlechrome/4285F4" width="19" align="middle" alt="Portfolio"/> &nbsp; Portfolio
+    <img src="https://img.shields.io/badge/↗_PORTFOLIO-1A1A1A?style=for-the-badge&logo=googlechrome&logoColor=4285F4" height="32" alt="Portfolio"/>
   </a>
 </p>
 
+---
 ---
 ---
