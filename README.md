@@ -3,11 +3,7 @@
 
 ### `web developer` · `nepal 🇳🇵`
 
-- 🔭 Currently working on personal projects
-- 🌱 Learning React, Node.js, Git & Docker
-- 💻 Working with JavaScript and modern web technologies
-- ⚡ Always experimenting, building and learning
-
+- ⚡ Getting deeper into MERN stack
 ---
 
 ## 🌐 CONNECT
@@ -30,9 +26,7 @@
 ![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
 ![TailwindCSS](https://img.shields.io/badge/TailwindCSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![npm](https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-0db7ed?style=for-the-badge&logo=docker&logoColor=white)
 
 ### TOOLS & ENVIRONMENTS
@@ -40,8 +34,6 @@
 ![VS Code](https://img.shields.io/badge/VS_Code-0078D7?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
 ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
-![Garuda Linux](https://img.shields.io/badge/Garuda_Linux-27AE60?style=for-the-badge&logo=garuda&logoColor=white)
-![Rainmeter](https://img.shields.io/badge/Rainmeter-19519B?style=for-the-badge&logo=rainmeter&logoColor=white)
 
 ### SECURITY & NETWORKING
 
@@ -63,7 +55,7 @@
 
 ### DEVELOPMENT & TUNNELING
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Python 3](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Ngrok](https://img.shields.io/badge/Ngrok-29C1FF?style=for-the-badge&logo=ngrok&logoColor=white)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-FF8800?style=for-the-badge&logo=cloudflare&logoColor=white)
 
@@ -92,7 +84,3 @@
 - **Portfolio:** [Visit Website](https://bhattarya1234.github.io/Portfolio/)
 
 ---
-
-<p align="center">
-  <sub>© 2026 Aarya Bhatt · Built with curiosity and code.</sub>
-</p>
