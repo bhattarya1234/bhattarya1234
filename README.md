@@ -8,7 +8,7 @@
 
 ### `Mern developer` · `nepal 🇳🇵`
 ---
-## 🌐 CONNECT
+## ⚡ CONNECT
 
 <p>
   <a href="https://www.facebook.com/profile.php?id=100079258781761">
