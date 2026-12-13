@@ -49,7 +49,7 @@
   <img src="https://cdn.simpleicons.org/hackthebox/9FEF00" width="38" height="38" alt="Hack The Box">
   <img src="https://cdn.simpleicons.org/metasploit/3795D2" width="38" height="38" alt="Metasploit">
   <img src="https://cdn.simpleicons.org/wireshark/1679A7" width="38" height="38" alt="Wireshark">
-  <img src="https://cdn.simpleicons.org/nmap/4682B4" width="38" height="38" alt="Nmap">
+  <img src="https://cdn.jsdelivr.net/npm/simple-icons@v16/icons/nmap.svg" width="38" height="38" alt="Nmap">
 </p>
 
 ---
