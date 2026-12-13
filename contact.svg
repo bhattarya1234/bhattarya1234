@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="220" viewBox="0 0 850 220">
+  <title>Contact</title>
+  <style>
+    text{font-family:'Courier New',monospace}
+    .muted{fill:#8b949e}.main{fill:#c9d1d9}.accent{fill:#58a6ff}
+    .line{stroke:#30363d;stroke-width:1}
+    .pulse{animation:pulse 2s ease-in-out infinite}
+    .cursor{animation:blink 1s steps(2) infinite}
+    @keyframes pulse{50%{opacity:.4}}
+    @keyframes blink{50%{opacity:0}}
+    a:hover text{fill:#79c0ff}
+  </style>
+  <rect width="850" height="220" rx="9" fill="#0d1117"/>
+  <rect x="1" y="1" width="848" height="218" rx="9" fill="none" stroke="#30363d"/>
+  <circle cx="23" cy="22" r="4" fill="#8b949e"/>
+  <circle cx="39" cy="22" r="4" fill="#8b949e" opacity=".5"/>
+  <circle cx="55" cy="22" r="4" fill="#8b949e" opacity=".3"/>
+  <text x="78" y="26" font-size="11" class="muted">contact.sh</text>
+  <line x1="20" y1="43" x2="830" y2="43" class="line"/>
+  <text x="30" y="83" font-size="12" class="muted">$ establish_connection</text>
+  <text x="30" y="119" font-size="27" class="main">Let's connect<tspan class="accent">.</tspan></text>
+  <rect x="30" y="139" width="5" height="5" fill="#3fb950" class="pulse"/>
+  <text x="44" y="146" font-size="11" class="muted">OPEN TO CONVERSATIONS</text>
+  <line x1="425" y1="65" x2="425" y2="190" class="line"/>
+  <a href="mailto:bhattarya190@gmail.com">
+    <text x="455" y="85" font-size="11" class="muted">01 / EMAIL</text>
+    <text x="455" y="108" font-size="14" class="main">bhattarya190@gmail.com</text>
+    <text x="810" y="108" font-size="15" class="accent" text-anchor="end">↗</text>
+  </a>
+  <a href="https://bhattarya1234.github.io/Portfolio/">
+    <text x="455" y="151" font-size="11" class="muted">02 / PORTFOLIO</text>
+    <text x="455" y="174" font-size="14" class="main">Visit my website</text>
+    <text x="810" y="174" font-size="15" class="accent" text-anchor="end">↗</text>
+  </a>
+  <text x="30" y="196" font-size="10" class="muted">root@developer:~$</text>
+  <rect x="151" y="187" width="7" height="12" fill="#58a6ff" class="cursor"/>
+</svg>
