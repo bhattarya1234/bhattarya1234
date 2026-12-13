@@ -1,8 +1,6 @@
 
 # 👋 Ayo, I'm Aarya
-<p align="center">
-  <img src="./assets/profile.svg" width="100%" />
-</p>
+<img src="./profile.svg" width="100%" alt="Profile SVG">
 
 ### `Mern developer` · `nepal 🇳🇵`
 
