@@ -7,8 +7,6 @@
 </p>
 
 ### `Mern developer` · `nepal 🇳🇵`
-
-- ⚡ Getting deeper into MERN stack
 ---
 
 ## 🌐 CONNECT
