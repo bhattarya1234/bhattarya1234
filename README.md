@@ -1,11 +1,9 @@
 
-<p align="center">
-  <picture>
+
     <source media="(prefers-color-scheme: dark)" srcset="./flight-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./flight-light (2).svg">
     <img src="./profile-dark.svg" width="100%" alt="Profile">
-  </picture>
-</p>
+
 ### `Mern developer` · `nepal 🇳🇵`
 
 - ⚡ Getting deeper into MERN stack
