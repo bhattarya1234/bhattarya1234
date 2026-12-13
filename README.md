@@ -1,4 +1,4 @@
-<img src="./flight-dark.svg" width="100%" alt="Profile">
+<img src="./flight-dark.svg" alt="Banner" width="100%">
 
 ### `Mern developer` · `nepal 🇳🇵`
 
