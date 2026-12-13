@@ -1,6 +1,5 @@
-<p align="center">
 <img src="./flight-dark.svg" width="100%" alt="Profile">
-</p>
+
 ### `Mern developer` · `nepal 🇳🇵`
 
 - ⚡ Getting deeper into MERN stack
