@@ -1,16 +1,17 @@
 
-# 👋 Hey, I'm Aarya
+# 👋 Ayo, I'm Aarya
 
-### `Developer from Nepal 🇳🇵`
+### `web developer` · `nepal 🇳🇵`
 
-Interested in web development, building personal projects, and exploring how things work behind the scenes.
+Building for the web, breaking things, and figuring out how they work.
 
-- 🔭 **Building:** Personal projects
-- 🌱 **Learning:** React, Node.js, Git & Docker
-- 💻 **Working with:** JavaScript and web technologies
-- ⚡ **Always:** Experimenting and learning
+- ⌘ **Building** — Personal projects & web experiments
+- ⌁ **Learning** — React, Node.js, Git & Docker
+- ⌘ **Stack** — JavaScript, frontend & backend
+- ⌁ **Interests** — Development, systems & technology
 
 ---
+
 
 ## 🌐 CONNECT
 
