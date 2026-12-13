@@ -1,7 +1,7 @@
 
 # 👋 Ayo, I'm Aarya
 
-### `web developer` · `nepal 🇳🇵`
+### `Mern developer` · `nepal 🇳🇵`
 
 - ⚡ Getting deeper into MERN stack
 ---
