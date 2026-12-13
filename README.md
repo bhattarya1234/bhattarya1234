@@ -3,15 +3,12 @@
 
 ### `web developer` · `nepal 🇳🇵`
 
-Building for the web, breaking things, and figuring out how they work.
-
-- ⌘ **Building** — Personal projects & web experiments
-- ⌁ **Learning** — React, Node.js, Git & Docker
-- ⌘ **Stack** — JavaScript, frontend & backend
-- ⌁ **Interests** — Development, systems & technology
+- 🔭 Currently working on personal projects
+- 🌱 Learning React, Node.js, Git & Docker
+- 💻 Working with JavaScript and modern web technologies
+- ⚡ Always experimenting, building and learning
 
 ---
-
 
 ## 🌐 CONNECT
 
