@@ -80,10 +80,6 @@
 </table>
 
 ---
-
-## 📫 CONTACT
-
-- **Email:** bhattarya190@gmail.com
-- **Portfolio:** [Visit Website](https://bhattarya1234.github.io/Portfolio/)
-
----
+<p align="center">
+  <img src="./contact.svg" width="100%" alt="Contact">
+</p>
