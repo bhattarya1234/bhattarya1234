@@ -8,13 +8,7 @@
 
 ### `Mern developer` · `nepal 🇳🇵`
 ---
-## ⚡CONNECT
 
-<p>
-  <a href="mailto:bhattarya190@gmail.com">Email</a>
-  &nbsp;·&nbsp;
-  <a href="https://bhattarya1234.github.io/Portfolio/">Portfolio</a>
-</p>
 
 <sub>Feel free to reach out. Always down to connect and build cool stuff.</sub>
 
@@ -77,4 +71,11 @@
 </p>
 <p align="center">
   <img src="./contact.svg" width="100%" alt="Contact">
+</p>
+## ⚡CONNECT
+
+<p>
+  <a href="mailto:bhattarya190@gmail.com">Email</a>
+  &nbsp;·&nbsp;
+  <a href="https://bhattarya1234.github.io/Portfolio/">Portfolio</a>
 </p>
