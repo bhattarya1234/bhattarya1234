@@ -21,48 +21,36 @@
 
 ### DEVELOPMENT
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-0db7ed?style=for-the-badge&logo=docker&logoColor=white)
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,tailwind,php,mongodb,docker&perline=10](https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,tailwind,php,mongodb,docker\&perline=10)" alt="Development technologies" />
+\</p>
 
 ### TOOLS & ENVIRONMENTS
 
-![VS Code](https://img.shields.io/badge/VS_Code-0078D7?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=vscode,kali,ubuntu,linux,python&perline=10](https://skillicons.dev/icons?i=vscode,kali,ubuntu,linux,python\&perline=10)" alt="Development tools and environments" />
+\</p>
 
 ### SECURITY & NETWORKING
 
-![Hack The Box](https://img.shields.io/badge/Hack_The_Box-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black)
-![Metasploit](https://img.shields.io/badge/Metasploit-3795D2?style=for-the-badge&logo=metasploit&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
-![John the Ripper](https://img.shields.io/badge/John_the_Ripper-800000?style=for-the-badge&logo=kalilinux&logoColor=white)
-![Nmap](https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge&logo=kalilinux&logoColor=white)
-![Bettercap](https://img.shields.io/badge/Bettercap-1E90FF?style=for-the-badge&logo=terminal&logoColor=white)
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/Hack_The_Box-9FEF00?style=flat-square&logo=hackthebox&logoColor=black](https://img.shields.io/badge/Hack_The_Box-9FEF00?style=flat-square\&logo=hackthebox\&logoColor=black)" />
+&#x20; \<img src="[https://img.shields.io/badge/Metasploit-3795D2?style=flat-square&logo=metasploit&logoColor=white](https://img.shields.io/badge/Metasploit-3795D2?style=flat-square\&logo=metasploit\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square\&logo=wireshark\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/John_the_Ripper-800000?style=flat-square&logo=kalilinux&logoColor=white](https://img.shields.io/badge/John_the_Ripper-800000?style=flat-square\&logo=kalilinux\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Nmap-4682B4?style=flat-square&logo=kalilinux&logoColor=white](https://img.shields.io/badge/Nmap-4682B4?style=flat-square\&logo=kalilinux\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Bettercap-1E90FF?style=flat-square&logo=gnometerminal&logoColor=white](https://img.shields.io/badge/Bettercap-1E90FF?style=flat-square\&logo=gnometerminal\&logoColor=white)" />
+\</p>
 
 ---
 
 ## ☁️ HOSTING & DEPLOYMENT
 
-![Replit](https://img.shields.io/badge/Replit-F26207?style=for-the-badge&logo=replit&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)
-![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-181717?style=for-the-badge&logo=github&logoColor=white)
+\<p>   \<img src="[https://skillicons.dev/icons?i=replit,vercel,netlify,github,cloudflare&perline=10](https://skillicons.dev/icons?i=replit,vercel,netlify,github,cloudflare\&perline=10)" alt="Hosting and deployment" /> \</p>
 
 ### DEVELOPMENT & TUNNELING
 
-![Python 3](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Ngrok](https://img.shields.io/badge/Ngrok-29C1FF?style=for-the-badge&logo=ngrok&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-FF8800?style=for-the-badge&logo=cloudflare&logoColor=white)
-
----
+\<p>   \<img src="[https://skillicons.dev/icons?i=python,cloudflare&perline=10](https://skillicons.dev/icons?i=python,cloudflare\&perline=10)" alt="Development and tunneling" />   \<img src="[https://img.shields.io/badge/Ngrok-29C1FF?style=flat-square&logo=ngrok&logoColor=white](https://img.shields.io/badge/Ngrok-29C1FF?style=flat-square\&logo=ngrok\&logoColor=white)" /> \</p>
 
 ## 📊 GITHUB STATS
 
