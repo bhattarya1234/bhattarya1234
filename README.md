@@ -8,20 +8,17 @@
 
 ### `Mern developer` · `nepal 🇳🇵`
 ---
-## ⚡ CONNECT
+## ⚡CONNECT
 
 <p>
-  <a href="https://www.facebook.com/profile.php?id=100079258781761">
-    <img src="https://cdn.simpleicons.org/facebook/1877F2" width="38" height="38" alt="Facebook">
-  </a>
-  &nbsp;
-  <a href="https://www.instagram.com/w0.ami/">
-    <img src="https://cdn.simpleicons.org/instagram/E4405F" width="38" height="38" alt="Instagram">
-  </a>
-  &nbsp;
-  <a href="https://discord.com/users/nancyboi07">
-    <img src="https://cdn.simpleicons.org/discord/5865F2" width="38" height="38" alt="Discord">
-  </a>
+  <a href="mailto:bhattarya190@gmail.com">Email</a>
+  &nbsp;·&nbsp;
+  <a href="https://bhattarya1234.github.io/Portfolio/">Portfolio</a>
+</p>
+
+<sub>Feel free to reach out. Always down to connect and build cool stuff.</sub>
+
+---
 </p>
 
 ---
