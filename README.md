@@ -73,9 +73,6 @@
   <img src="https://cdn.simpleicons.org/ngrok/29C1FF" width="38" height="38" alt="Ngrok">
   <img src="https://cdn.simpleicons.org/cloudflare/F38020" width="38" height="38" alt="Cloudflare">
 </p>
-<p align="center">
-  <img src="./contact.svg" width="100%" alt="Contact">
-</p>
 
 ## CONTACT
 
