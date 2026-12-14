@@ -8,7 +8,6 @@
 </p>
 
 ### `MERN Developer` · `Nepal 🇳🇵`
-* `Tnx for visiting`
 ---
 
 ## SOCIALS
@@ -104,4 +103,7 @@
 ## VISITOR
 <p align="center">
   <img src="https://count.getloli.com/@bhattarya1234?theme=booru-smtg&padding=6&offset=1&align=top&scale=1.0&pixelated=1&darkmode=auto" alt="Visitor Count">
+  <br>
+  * `Tnx for visiting`
+
 </p>
