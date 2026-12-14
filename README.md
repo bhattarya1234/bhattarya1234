@@ -98,9 +98,9 @@
   </a>
 </p>
 ---
+</details>
 
 ## VISITOR
-
 <p align="center">
-  <img src="https://count.getloli.com/@bhattarya1234?theme=shimeji&padding=16&offset=0&align=top&scale=1&pixelated=1&darkmode=auto" alt="Visitor Count">
+  <img src="https://count.getloli.com/@bhattarya1234?theme=booru-yuyuyui&padding=16&offset=1&align=top&scale=1&pixelated=1&darkmode=auto" alt="Visitor Count">
 </p>
