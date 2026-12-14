@@ -1,6 +1,3 @@
-<p align="center">
- <img src="https://raw.githubusercontent.com/bhattarya1234/bhattarya1234/output/github-contribution-grid-snake.svg" alt="Contribution Snake">
-</p>
 
 <p align="center">
   <picture>
