@@ -80,13 +80,9 @@
     <img src="https://img.shields.io/badge/✉_EMAIL-1A1A1A?style=for-the-badge&logo=gmail&logoColor=EA4335" height="32" alt="Email"/>
   </a>
   &nbsp;&nbsp;
-  <a href="https://bhattarya1234.github.io/Portfolio/">
     <img src="https://img.shields.io/badge/↗_PORTFOLIO-1A1A1A?style=for-the-badge&logo=googlechrome&logoColor=4285F4" height="32" alt="Portfolio"/>
-  </a>
+  
 </p>
-
----
-
 
 <details>
   <summary><b>GitHub Stats</b></summary>
