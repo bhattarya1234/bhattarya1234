@@ -11,8 +11,8 @@
 
 * Got too many ideas, not enough time
 * Debugging stuff I probably broke myself
-- Turning curiosity into little projects
-- `Tnx for visiting`
+* Turning curiosity into little projects
+* `Tnx for visiting`
 ---
 
 ## SOCIALS
