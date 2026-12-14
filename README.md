@@ -10,9 +10,9 @@
 ### `MERN Developer` · `Nepal 🇳🇵`
 <h1 align='center'> Hi there!</h1>
 
-* Got too many ideas, not enough time
-* Debugging stuff I probably broke myself
-* Turning curiosity into little projects
+* No particular workflow
+* Tabs > actual plans
+* Weirdly specific interests
 * `Tnx for visiting`
 ---
 
@@ -76,8 +76,6 @@
   <img src="https://cdn.simpleicons.org/ngrok/29C1FF" width="38" height="38" alt="Ngrok">
   <img src="https://cdn.simpleicons.org/cloudflare/F38020" width="38" height="38" alt="Cloudflare">
 </p>
-
----
 
 ## CONTACT
 
