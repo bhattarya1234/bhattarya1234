@@ -103,9 +103,7 @@
 
 <p align="center">
   <img src="https://github-readme-streak-stats-five-roan.vercel.app/?user=bhattarya1234&theme=monokai">
-  <a href="https://github.com/bhattarya1234">
-    <img src="https://v0-git-hub-streak-score-card-phi.vercel.app/api/card-with-avatar?username=bhattarya1234&theme=%7B%22backgroundColor%22%3A%22%231a1b27%22%2C%22textColor%22%3A%22%23ffffff%22%2C%22accentColor%22%3A%22%2300d4aa%22%2C%22borderColor%22%3A%22%2330363d%22%2C%22waterColor%22%3A%22%2300d4aa%22%2C%22streakColor%22%3A%22%23ff6b6b%22%7D&t=1" />
-  </a>
+
 </p>
 ---
 
