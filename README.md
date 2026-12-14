@@ -56,7 +56,7 @@
 
 ---
 
-## ☁️ HOSTING & DEPLOYMENT
+### ☁️ HOSTING & DEPLOYMENT
 
 <p>
   <img src="https://cdn.simpleicons.org/replit/F26207" width="38" height="38" alt="Replit">
