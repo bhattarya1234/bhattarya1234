@@ -13,9 +13,9 @@
 ## SOCIALS
 
 <p align="left">
-  <a href="https://www.facebook.com/profile.php?id=100079258781761"><img src="https://img.shields.io/badge/Facebook-222222?style=flat&logo=facebook&logoColor=white" height="30"></a>&nbsp;
-  <a href="https://www.instagram.com/w0.ami/"><img src="https://img.shields.io/badge/Instagram-222222?style=flat&logo=instagram&logoColor=white" height="30"></a>&nbsp;
-  <a href="https://discord.com/users/nancyboi07"><img src="https://img.shields.io/badge/Discord-222222?style=flat&logo=discord&logoColor=white" height="30"></a>
+  <a href="https://www.facebook.com/profile.php?id=100079258781761"><img src="https://cdn.simpleicons.org/facebook/AAAAAA" width="30" height="30" alt="Facebook"></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://www.instagram.com/w0.ami/"><img src="https://cdn.simpleicons.org/instagram/AAAAAA" width="30" height="30" alt="Instagram"></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://discord.com/users/nancyboi07"><img src="https://cdn.simpleicons.org/discord/AAAAAA" width="30" height="30" alt="Discord"></a>
 </p>
 
 ---
