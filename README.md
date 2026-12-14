@@ -74,44 +74,30 @@
 
 ## CONTACT
 
-<p align="left">
-  <a href="mailto:bhattarya190@gmail.com">
-    <img src="https://img.shields.io/badge/✉_EMAIL-1A1A1A?style=for-the-badge&logo=gmail&logoColor=EA4335" height="32" alt="Email"/>
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://bhattarya1234.github.io/Portfolio/">
-    <img src="https://img.shields.io/badge/↗_PORTFOLIO-1A1A1A?style=for-the-badge&logo=googlechrome&logoColor=4285F4" height="32" alt="Portfolio"/>
-  </a>
-</p>
-<p align="center">
- <img src="https://raw.githubusercontent.com/bhattarya1234/bhattarya1234/output/github-contribution-grid-snake.svg" alt="Contribution Snake">
-</p>
-
-<details>
- <summary>「¿」 <b>GitHub Stats</b></summary>
- <br/>
-
-   
-<p align="center">
-   <a href="https://github.com/bhattarya1234">
-   </a>
-  
-  <img src="https://raw.githubusercontent.com/bhattarya1234/bhattarya1234/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake">
-
- </p>
-
- <p align="center">
-   <a href="https://github.com/bhattarya1234">
-     <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=bhattarya1234&theme=monokai"/>
-   </a>
- </p>
-
-</details>
+\<p align="left">
+&#x20; \<a href="mailto\:bhattarya190\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/✉\_EMAIL-1A1A1A?style=for-the-badge&logo=gmail&logoColor=EA4335](https://img.shields.io/badge/✉_EMAIL-1A1A1A?style=for-the-badge\&logo=gmail\&logoColor=EA4335)" height="32" alt="Email"/>
+&#x20; \</a>
+&#x20; \&nbsp;\&nbsp;
+&#x20; \<a href="[https://bhattarya1234.github.io/Portfolio/](https://bhattarya1234.github.io/Portfolio/)">
+&#x20;   \<img src="[https://img.shields.io/badge/↗\_PORTFOLIO-1A1A1A?style=for-the-badge&logo=googlechrome&logoColor=4285F4](https://img.shields.io/badge/↗_PORTFOLIO-1A1A1A?style=for-the-badge\&logo=googlechrome\&logoColor=4285F4)" height="32" alt="Portfolio"/>
+&#x20; \</a>
+\</p>
 
 ---
 
-## Visitor
+\<p align="center">
+&#x20; \<img src="[https://raw.githubusercontent.com/bhattarya1234/bhattarya1234/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/bhattarya1234/bhattarya1234/output/github-contribution-grid-snake.svg)" alt="Contribution Snake">
+\</p>
 
-<p align="center">
- <img align="center" alt="Visitor Count" src="https://count.getloli.com/get/@:bhattarya1234?theme=booru-smtg">
-</p>
+\<details>   \<summary>「¿」 \<b>GitHub Stats\</b>\</summary>   \<br/>
+
+&#x20; \<p align="center">     \<a href="[https://github.com/bhattarya1234](https://github.com/bhattarya1234)">       \<img src="[https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=bhattarya1234&theme=monokai](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=bhattarya1234\&theme=monokai)" alt="GitHub Profile Summary"/>     \</a>   \</p> \</details>
+
+---
+
+## VISITOR
+
+\<p align="center">
+&#x20; \<img src="[https://count.getloli.com/get/@\:bhattarya1234?theme=booru-smtg](https://count.getloli.com/get/@\:bhattarya1234?theme=booru-smtg)" alt="Visitor Count">
+\</p>
