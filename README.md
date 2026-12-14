@@ -89,7 +89,7 @@
 
 
 <details>
-  <summary>「¿」 <b>GitHub Stats</b></summary>
+  <summary>➺ <b>GitHub Stats</b></summary>
   <br/>
 
   <p align="center">
