@@ -1,4 +1,8 @@
 <p align="center">
+ <img src="https://raw.githubusercontent.com/bhattarya1234/bhattarya1234/output/github-contribution-grid-snake.svg" alt="Contribution Snake">
+</p>
+
+<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./fight-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./fight-light (5).svg">
