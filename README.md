@@ -102,5 +102,5 @@
 
 ## VISITOR
 <p align="center">
-<img align="center" alt="count" src="https://count.getloli.com/get/@:Lord-Samuel?theme=booru-smtg">
+<img align="center" alt="count" src="https://count.getloli.com/get/@:bhattary1234?theme=booru-smtg">
 </p>
