@@ -20,7 +20,7 @@
 
 ---
 
-##  TECH STACK
+##  ⌗  TECH STACK
 
 ### DEVELOPMENT
 
