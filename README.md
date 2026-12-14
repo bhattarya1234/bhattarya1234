@@ -8,11 +8,6 @@
 </p>
 
 ### `MERN Developer` · `Nepal 🇳🇵`
-<h1 align='center'> Hi there!</h1>
-
-* No particular workflow
-* Tabs > actual plans
-* Weirdly specific interests
 * `Tnx for visiting`
 ---
 
