@@ -102,5 +102,5 @@
 
 ## VISITOR
 <p align="center">
-<img align="center" alt="count" src="https://count.getloli.com/get/@:bhattary1234?theme=booru-smtg">
+  <img src="https://count.getloli.com/@bhattarya1234?theme=shimeji&padding=6&offset=1&align=top&scale=1.0&pixelated=1&darkmode=auto" alt="Visitor Count">
 </p>
