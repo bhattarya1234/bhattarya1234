@@ -7,7 +7,12 @@
 </p>
 
 ### `MERN Developer` · `Nepal 🇳🇵`
+<h1 align='center'> Hi there!</h1>
 
+* Got too many ideas, not enough time
+* Debugging stuff I probably broke myself
+- Turning curiosity into little projects
+- `Tnx for visiting`
 ---
 
 ## SOCIALS
