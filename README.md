@@ -1,8 +1,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./fight-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./fight-light (5).svg">
+    <source media="(prefers-color-scheme: dark)" srcset="./fight-dar-delayedk.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./fight-light-delayed.svg">
     <img src="./fight-dark.svg" alt="Profile" width="100%">
   </picture>
 </p>
